@@ -4,7 +4,7 @@
 
 This project is a simulation-based research project developed for the course:
 
-**Cloud Computing / Software & Simulation-Based Technologies**
+**Cloud Computing **
 
 The system simulates an intelligent cloud load balancing environment using Python. Traditional load balancing techniques such as Round Robin and FCFS often fail during heavy traffic conditions because they do not consider server load dynamically.
 
@@ -84,12 +84,12 @@ This project solves these problems using a smart AI-based load balancing simulat
 AI_Load_Balancer_Project/
 │
 ├── main.py
-├── graphs.py
+├
 ├── README.md
 ├── report.docx
 ├── presentation.pptx
-├── screenshots/
-└── outputs/
+├── screenshots/graph
+└
 ```
 
 ---
@@ -129,7 +129,7 @@ if users > max_limit:
 ## Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/your-username/AI_Load_Balancer_Project.git
+ git remote add origin https://github.com/shaikhUrooj9/AI_Load_Balancer_Project.git
 ```
 
 ## Step 2: Open Project Folder
@@ -239,10 +239,14 @@ This project successfully demonstrates an AI-based intelligent cloud load balanc
 The proposed approach provides better efficiency than traditional load balancing techniques and represents a practical implementation of cloud computing concepts.
 
 ---
+ 
+#  github link 
+https://github.com/shaikhUrooj9/AI_Load_Balancer_Project.git
 
+---
 # Author
 
-Urooj Shaikh
+Urooj Fatima
 
 ---
 
